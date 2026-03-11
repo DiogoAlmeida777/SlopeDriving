@@ -1,0 +1,3 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Label text="The Vehicles, Road Material and Skybox were developed by Unity&#10; for the Junior Programmer learning pathway.&#10;https://learn.unity.com/pathway/junior-programmer&#10;" name="Copyright" style="left: 10px; bottom: 10px; background-color: rgba(0, 0, 0, 0); color: rgb(255, 255, 255); -unity-text-outline-color: rgb(0, 0, 0); -unity-text-outline-width: 1px; font-size: 20px; -unity-font-style: bold; white-space: nowrap; -unity-text-align: upper-left; position: absolute;"/>
+</ui:UXML>
