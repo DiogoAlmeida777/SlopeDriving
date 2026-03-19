@@ -37,7 +37,7 @@
             "bindings": [
                 {
                     "name": "3D Vector",
-                    "id": "a502e9aa-7d90-4adf-a3cf-21ad7618da29",
+                    "id": "4a6df2de-22de-414a-b2a0-a8f008b7d0af",
                     "path": "3DVector",
                     "interactions": "",
                     "processors": "",
@@ -47,23 +47,67 @@
                     "isPartOfComposite": false
                 },
                 {
+                    "name": "up",
+                    "id": "c560770e-5ded-4db0-be43-e70df43ec6ca",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "down",
+                    "id": "b1aba32f-53b7-4fd1-a53a-43c3f292ab40",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "left",
+                    "id": "dd36efd1-85f5-4cce-909a-c47a24648c6a",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "right",
+                    "id": "69965069-d835-4f25-9c71-8c33bd853a71",
+                    "path": "<Keyboard>/d",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
                     "name": "forward",
-                    "id": "57805216-3055-4a3f-8adf-2ad585d410ae",
+                    "id": "b4bac273-9473-4bf0-a390-0383aa166c8e",
                     "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard",
+                    "groups": "",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "backward",
-                    "id": "1bafa8b3-9ae8-47a1-81bd-236ef35b5a16",
+                    "id": "a1fcf7ca-726c-42e1-8af1-313f65ed5924",
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard",
+                    "groups": "",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -82,7 +126,7 @@
                 {
                     "name": "negative",
                     "id": "a4046265-f5f4-42f5-ad7a-0b3d504d5f6d",
-                    "path": "<Keyboard>/a",
+                    "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard",
@@ -93,7 +137,7 @@
                 {
                     "name": "positive",
                     "id": "997fdc9c-1144-4af6-bbd5-0651f122c644",
-                    "path": "<Keyboard>/d",
+                    "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard",

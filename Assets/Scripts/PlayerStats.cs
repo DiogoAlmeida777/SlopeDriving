@@ -1,3 +1,6 @@
+
+// NAO ESTA A SER USADO
+
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "PlayerStats", menuName = "Scriptable Objects/PlayerStats")]

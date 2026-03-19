@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class CarSpawner : Spawner
 {
-    public GameObject carPrefab;
+    public GameObject[] carPrefabs;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,7 +17,8 @@ public class CarSpawner : Spawner
         WaitForSeconds delay = new WaitForSeconds(inBetweenDelay);
         while (true)
         {
-            Instantiate(carPrefab,transform.position, transform.localRotation);
+            int i = Random.Range(0, carPrefabs.Length);
+            Instantiate(carPrefabs[i],transform.position, transform.localRotation);
             yield return delay;
         }
     }
